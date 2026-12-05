@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Furniture Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Furniture Management System</h1>
+
+    <div class="form-container">
+
+        <input type="number" id="furnitureId" placeholder="Furniture ID">
+
+        <input type="text" id="furnitureName" placeholder="Furniture Name">
+
+        <input type="text" id="furnitureCategory" placeholder="Furniture Category">
+
+        <input type="text" id="material" placeholder="Material">
+
+        <input type="text" id="brand" placeholder="Brand">
+
+        <input type="number" id="price" placeholder="Price">
+
+        <input type="number" id="stockQuantity" placeholder="Stock Quantity">
+
+        <input type="number" id="warrantyYears" placeholder="Warranty Years">
+
+        <button onclick="addFurniture()">Add Furniture</button>
+        <button onclick="updateFurniture()">Update Furniture</button>
+        <button onclick="loadFurniture()">Get All Furniture</button>
+
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Category</th>
+                <th>Material</th>
+                <th>Brand</th>
+                <th>Price</th>
+                <th>Stock</th>
+                <th>Warranty</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+
+        <tbody id="furnitureTable"></tbody>
+
+    </table>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
